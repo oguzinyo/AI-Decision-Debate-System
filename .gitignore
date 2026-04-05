@@ -1,0 +1,36 @@
+# ── Python ────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ── Virtual Environment ──────────────────────────────────────
+venv/
+.venv/
+env/
+.env/
+
+# ── IDE / Editor ─────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── OS Generated ─────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Data (runtime generated & large files) ───────────────────
+data/chroma/
+data/pdfs/
+
+# ── Misc ─────────────────────────────────────────────────────
+*.log
+.env
+.env.*
